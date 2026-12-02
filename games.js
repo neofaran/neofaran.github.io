@@ -60,6 +60,19 @@ window.GAMES = [
     page: "galactic-dominion/",
     play: "https://play.google.com/store/apps/details?id=com.macsoft.galacticdominion",
     privacy: "galactic-dominion/privacy.html"
+  },
+  {
+    id: "tiny-spartans",
+    title: "Tiny Spartans",
+    tagline: "Defend the castle. Conquer the realm.",
+    description: "A stylized RTS and tower-survival game: hold your castle against enemy waves with different strategies, then lead the attack and conquer rival castles, towns and cities.",
+    genre: "Strategy",
+    platform: "Android, iOS",
+    status: "dev",
+    image: "tinyspartans/feature.png",
+    page: "tinyspartans/",
+    play: "",
+    privacy: "tinyspartans/privacy.html"
   }
 ];
 
