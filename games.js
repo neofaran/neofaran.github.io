@@ -73,6 +73,19 @@ window.GAMES = [
     page: "tinyspartans/",
     play: "",
     privacy: "tinyspartans/privacy.html"
+  },
+  {
+    id: "rise-of-the-rookie",
+    title: "Rise of the Rookie",
+    tagline: "Fight your way up the streets.",
+    description: "A third-person, open-world street-fighting RPG: fight through an urban neighbourhood, follow the story chapters and side missions, and grow your skills.",
+    genre: "Action RPG",
+    platform: "Android",
+    status: "dev",
+    image: "rookie/feature.png",
+    page: "rookie/",
+    play: "",
+    privacy: "rookie/privacy.html"
   }
 ];
 
