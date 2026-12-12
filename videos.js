@@ -26,6 +26,13 @@
 window.VIDEOS = [
 
   // ===== PASTE YOUR VIDEOS BELOW THIS LINE =====
+  {
+    title: "Rise of the Rookie",
+    project: "Rise of the Rookie",
+    category: "Games",
+    description: "A third-person, open-world street-fighting RPG: fight your way up the streets, take on story missions and survive the pit. Now on Google Play.",
+    youtube: "https://www.youtube.com/watch?v=PfSVn_5Seso"
+  },
  {
     title: "Hunt for the Pride: hunting and fighting",
     project: "Hunt for the Pride",
