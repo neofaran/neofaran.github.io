@@ -78,13 +78,13 @@ window.GAMES = [
     id: "rise-of-the-rookie",
     title: "Rise of the Rookie",
     tagline: "Fight your way up the streets.",
-    description: "A third-person, open-world street-fighting RPG: fight through an urban neighbourhood, follow the story chapters and side missions, and grow your skills.",
+    description: "A third-person, open-world street-fighting RPG: fight through an urban neighbourhood, follow the story chapters and side missions, grow your skills and test yourself in the Survival pit.",
     genre: "Action RPG",
     platform: "Android",
-    status: "dev",
+    status: "live",
     image: "rookie/feature.png",
     page: "rookie/",
-    play: "",
+    play: "https://play.google.com/store/apps/details?id=com.macsoft.rookiefighter",
     privacy: "rookie/privacy.html"
   }
 ];
